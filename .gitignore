@@ -1,0 +1,4 @@
+.env
+scored_leads.csv
+__pycache__/
+*.pyc
